@@ -15,7 +15,7 @@ ul {
 
 .fon{
     width: 100%;
-    height: 1000px;
+    height: 3000px;
     background-color: rgba(0, 0, 0, 0.556);
 
     display: flex;
@@ -29,7 +29,7 @@ ul {
 
 .fon1 {
     width: 100%;
-    height: 1000px;
+    height: 3000px;
     background-color: rgba(0, 0, 0, 0.556);
 
     display: flex;
@@ -55,7 +55,9 @@ ul {
 
 .modal1 {
     height: 448px;
-    width: px343;
+    width: 343px;
+    margin-left: 14px;  
+    margin-top: 200px;
 }
 
 .header-list {
@@ -109,7 +111,7 @@ ul {
 
 .divan-hero {
     width: 375px;
-    
+    height: 717px;
 }
 
 .hero-container {
@@ -192,9 +194,7 @@ ul {
 ██████╔╝██║░░╚██╔╝░░██║░░██║██║░╚███║
 ╚═════╝░╚═╝░░░╚═╝░░░╚═╝░░╚═╝╚═╝░░╚══╝ */
 
-.divan-container {
 
-}
 
 .divan-list {
     display: flex;
@@ -392,6 +392,8 @@ ul {
 }
 
 .footer-list-logo {
+    display: flex;
+    gap: 10px;
     position: absolute;
     margin-left: 200px;
 }
@@ -425,7 +427,7 @@ ul {
     display: none;
 }
 
-.divan-tablet {
+.divan-tablet, .sinihu, .krovat-tablet, .divan-raz-tablet, .tumba-tablet, .man, .stul-tablet, .contact-email {
     display: none;
 }
 
@@ -443,7 +445,19 @@ ul {
     height: 850px;
 }
 
-.divan-glavniy1, .divan-glavniy2 {
+.krovat-tablet, .divan-raz-tablet, .tumba-tablet, .sinihu, .man, .stul-tablet, .contact-email {
+    display: block;
+}
+
+.stul-tablet {
+    margin-bottom: 100px;
+}
+
+.krovat, .stul {
+    display: none;
+}
+
+.divan-glavniy1, .divan-glavniy2{
     display: block;
     position: absolute;
 }
@@ -513,4 +527,57 @@ ul {
         display: flex;
         justify-content: center;
     }
+
+    .products-minicontainer {
+        display: flex;
+        gap: 16px;
+    }
+
+    .bestsellers-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 32px;
+
+    }
+
+    .client-reviews {
+        display: flex;
+        gap: 16px;
+    }
+
+    .newsletter-container {
+        align-items: flex-start;
+        padding: 32px;
+    }
+
+    .footer {
+        height: 462px;
+    }
+    
+    .footer-list {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        margin-left: 400px;
+        margin-top: 32px;
+    }
+
+    .footer-list-logo {
+        margin-left: 580px;
+        gap: 20px;
+    }
+
+    .footer-privacy {
+        font-size: 16px;
+    }
+
+    .footer-adres, .footer-contact {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-adres {
+        margin-bottom: 30px;
+    }
+    
 }
