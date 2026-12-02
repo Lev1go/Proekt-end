@@ -13,7 +13,7 @@ ul {
     list-style: none;
 }
 
-.fon{
+.fon {
     width: 100%;
     height: 3000px;
     background-color: rgba(0, 0, 0, 0.556);
@@ -22,9 +22,10 @@ ul {
     justify-content: center;
 
     display: none;
-      position: fixed;
+    position: fixed;
     left: 0px;
     top: 0px;
+    z-index: 1000;
 }
 
 .fon1 {
@@ -36,28 +37,31 @@ ul {
     justify-content: center;
 
     display: none;
-      position: fixed;
+    position: fixed;
     left: 0px;
     top: 0px;
+    z-index: 1000;
 }
 
 .header {
     width: 375px;
 }
 
-.modal, .modal1{
+.modal,
+.modal1 {
     width: 375px;
     height: 800px;
     background-color: white;
-    position: relative;
+    position: fixed;
     padding: 30px;
+    z-index: 1001;
 }
 
 .modal1 {
     height: 448px;
     width: 343px;
-    margin-left: 14px;  
     margin-top: 200px;
+    padding: 15px;
 }
 
 .header-list {
@@ -69,7 +73,7 @@ ul {
     margin-top: 114px;
 }
 
-.modal-button .modal-button1{
+.modal-button .modal-button1 {
     border: none;
     background: none;
     position: relative;
@@ -82,7 +86,7 @@ ul {
     height: 88px;
     width: 375px;
     align-items: center;
-    
+
 }
 
 .logo-md {
@@ -93,6 +97,7 @@ ul {
     color: #0A224A;
     font-size: 16px;
 }
+
 .nav {
     width: 375px;
     height: 88px;
@@ -124,7 +129,7 @@ ul {
     font-weight: 400;
     font-size: 28px;
     font-family: 'Playfair Display', sans-serif;
-    color: #0A224A  ;
+    color: #0A224A;
     line-height: 42px;
     text-transform: uppercase;
 }
@@ -338,7 +343,7 @@ ul {
 }
 
 .newsletter-title {
-    font-style: 28px;
+    font-size: 28px;
     font-weight: 400;
 }
 
@@ -423,11 +428,20 @@ ul {
     text-align: center;
 }
 
-.divan-glavniy1, .divan-glavniy2 {
+.divan-glavniy1,
+.divan-glavniy2 {
     display: none;
 }
 
-.divan-tablet, .sinihu, .krovat-tablet, .divan-raz-tablet, .tumba-tablet, .man, .stul-tablet, .contact-email {
+.divan-tablet,
+.sinihu,
+.krovat-tablet,
+.divan-raz-tablet,
+.tumba-tablet,
+.man,
+.stul-tablet,
+.contact-email,
+.podlokotnik {
     display: none;
 }
 
@@ -438,34 +452,44 @@ ul {
     }
 
     .burger-header {
-    padding-left: 570px;
-}
+        padding-left: 570px;
+    }
 
-.hero {
-    height: 850px;
-}
+    .hero {
+        height: 850px;
+    }
 
-.krovat-tablet, .divan-raz-tablet, .tumba-tablet, .sinihu, .man, .stul-tablet, .contact-email {
-    display: block;
-}
+    .krovat-tablet,
+    .divan-raz-tablet,
+    .tumba-tablet,
+    .sinihu,
+    .man,
+    .stul-tablet,
+    .contact-email,
+    .podlokotnik {
+        display: block;
+    }
 
-.stul-tablet {
-    margin-bottom: 100px;
-}
+    .stul-tablet {
+        margin-bottom: 100px;
+    }
 
-.krovat, .stul {
-    display: none;
-}
+    .krovat,
+    .stul {
+        display: none;
+    }
 
-.divan-glavniy1, .divan-glavniy2{
-    display: block;
-    position: absolute;
-}
+    .divan-glavniy1,
+    .divan-glavniy2 {
+        display: block;
+        position: absolute;
+    }
 
-.divan-glavniy1 {
-    margin-left: 20px;
-    margin-top: 200px;
-}
+    .divan-glavniy1 {
+        margin-left: 20px;
+        margin-top: 200px;
+    }
+
     .divan-glavniy2 {
         margin-left: 360px;
     }
@@ -519,7 +543,10 @@ ul {
         flex-direction: column;
     }
 
-    .g200, .g250, .g300, .g500 {
+    .g200,
+    .g250,
+    .g300,
+    .g500 {
         margin-left: 400px;
     }
 
@@ -553,7 +580,7 @@ ul {
     .footer {
         height: 462px;
     }
-    
+
     .footer-list {
         display: flex;
         flex-direction: column;
@@ -571,7 +598,8 @@ ul {
         font-size: 16px;
     }
 
-    .footer-adres, .footer-contact {
+    .footer-adres,
+    .footer-contact {
         display: flex;
         flex-direction: column;
     }
@@ -579,5 +607,48 @@ ul {
     .footer-adres {
         margin-bottom: 30px;
     }
+
+    .modal,
+    .modal1 {
+        height: 1024px;
+        width: 768px;
+        background-color: white;
+        position: fixed;
+        padding: 30px;
+    }
+
+    .modal1 {
+        height: 660px;
+        width: 600px;
+        margin-left: 55px;
+        margin-top: 200px;
+        display: flex;
+        padding: 0px;
+    }
+
+    .modal-button,
+    .modal-button1 {
+        border: none;
+        background: none;
+        position: fixed;
+        top: 60px;
+        right: 60px;
+        z-index: 10;
+    }
+
+    .modal-button1 {
+        border: none;
+        position: fixed;
+        top: 220px;
+        right: 160px;
+        z-index: 10;
+        background: white;
+    }
     
+    .logo-modal {
+    height: 95px;
+    width: 768px;
+
+    }
+
 }
