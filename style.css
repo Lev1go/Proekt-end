@@ -270,6 +270,7 @@ ul {
     font-size: 28px;
     font-weight: 400;
     text-align: center;
+    text-transform: uppercase;
 }
 
 .products-item {
@@ -314,6 +315,7 @@ ul {
     width: 343px;
     height: 230px;
     background-color: white;
+    padding: 20px;
 }
 
 .client-name {
@@ -441,7 +443,22 @@ ul {
 .man,
 .stul-tablet,
 .contact-email,
-.podlokotnik {
+.podlokotnik,
+.divan-gl3,
+.divan-polka,
+.header-list-header,
+.woman-2,
+.krovat-desktop,
+.stul-desktop,
+.divan-desktops,
+.podushka-desktop,
+.tumba-desktop,
+.lampa,
+.siniy-stul,
+.dwastula-desktop,
+.divan-raz-desktop,
+.divan-raz-desk,
+.tumba-desk {
     display: none;
 }
 
@@ -466,7 +483,9 @@ ul {
     .man,
     .stul-tablet,
     .contact-email,
-    .podlokotnik {
+    .podlokotnik,
+    .divan-raz-desk,
+    .tumba-desk {
         display: block;
     }
 
@@ -475,7 +494,20 @@ ul {
     }
 
     .krovat,
-    .stul {
+    .stul,
+    .divan-gl3,
+    .divan-polka,
+    .header-list-header,
+    .woman-2,
+    .krovat-desktop,
+    .stul-desktop,
+    .divan-desktops,
+    .podushka-desktop,
+    .tumba-desktop,
+    .lampa,
+    .siniy-stul,
+    .dwastula-desktop,
+    .divan-raz-desktop {
         display: none;
     }
 
@@ -644,11 +676,190 @@ ul {
         z-index: 10;
         background: white;
     }
-    
-    .logo-modal {
-    height: 95px;
-    width: 768px;
 
+    .logo-modal {
+        height: 95px;
+        width: 768px;
+
+    }
+}
+
+@media (min-width:1439px) {
+
+    .divan-glavniy2,
+    .divan-tablet,
+    .krovat-tablet,
+    .krovat-tablet,
+    .divan-raz-tablet,
+    .tumba-tablet,
+    .podushki,
+    .dwastula,
+    .stul-tablet {
+        display: none;
+    }
+
+    .divan-gl3,
+    .divan-polka,
+    .header-list-header,
+    .woman-2,
+    .sinihu,
+    .man,
+    .contact-email,
+    .divan-gl3,
+    .divan-polka,
+    .header-list-header,
+    .woman-2,
+    .krovat-desktop,
+    .stul-desktop,
+    .divan-desktops,
+    .podushka-desktop,
+    .tumba-desktop,
+    .lampa,
+    .siniy-stul,
+    .dwastula-desktop,
+    .divan-raz-desktop,
+    .divan-raz-desk,
+    .tumba-desk {
+        display: block;
+    }
+
+    .divan-gl3 {
+        position: absolute;
+        margin-left: 400px;
+        margin-top: 140px;
+    }
+
+    .divan-polka {
+        position: absolute;
+        margin-left: 1065px;
+        margin-top: 140px;
+    }
+
+    .hero-title {
+        margin-left: 20px;
+    }
+
+    .nav {
+        width: 1440px;
+        height: 95px;
+        display: flex;
+    }
+
+    .burger-header {
+        display: none;
+    }
+
+    .header-list-header {
+        display: flex;
+        gap: 30px;
+        margin-left: 650px;
+    }
+
+    .hero-text {
+        position: absolute;
+        margin-left: 1070px;
+        margin-top: 345px;
+
+    }
+
+    .hero-btn {
+        position: absolute;
+        margin-left: 1070px;
+        margin-top: 483px;
+    }
+
+    .logo-header {
+        padding-bottom: 36px;
+    }
+
+    .about-container {
+        width: 760px;
+        height: 500px;
+    }
+
+    .about-list {
+        gap: 55px;
+    }
+
+    .divan-desktops {
+        margin-left: 24px;
+    }
+
+    .divan-item {
+        width: 1096px;
+    }
+
+    .divan-list {
+        margin-left: 172px;
+    }
+
+    .g200,
+    .g250,
+    .g300,
+    .g500 {
+        margin-left: 760px;
+    }
+
+    .bestsellers-container {
+        display: flex;
+        flex-wrap: wrap;
+        margin-left: 632px;
+        margin-top: 420px;
+        position: absolute;
+    }
+
+    .newsletter-container {
+        margin-left: 172px;
+    }
+
+    .stul-desktop {
+        position: absolute;
+        margin-left: 808px;
+        margin-top: 20px;
+    }
+
+    .footer {
+        height: 262px;
+        width: 1440px;
+    }
+
+    .footer-list {
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+        margin-left: 404px;
+        margin-top: 44px;
+    }
+
+    .footer-list-logo {
+        margin-left: 1200px;
+        gap: 30px;
+    }
+
+    .footer-privacy {
+        font-size: 16px;
+        position: absolute;
+        margin-top: 180px;
+        margin-left: 420px;
+    }
+
+    .footer-contact {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        position: absolute;
+        margin-left: 404px;
+        margin-top: 102px;
+        gap: 24px;
+    }
+
+    .contact-email {
+        position: absolute;
+        margin-left: 300px;
+    }
+
+    .footer-adres {
+        display: flex;
     }
 
 }
