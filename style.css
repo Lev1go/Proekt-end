@@ -62,6 +62,7 @@ ul {
     width: 343px;
     margin-top: 200px;
     padding: 15px;
+    margin-left: 20px;
 }
 
 .header-list {
@@ -96,6 +97,19 @@ ul {
 .header-item {
     color: #0A224A;
     font-size: 16px;
+}
+
+.head-item {
+    transition: color 0.5s;
+}
+
+.head-item:hover {
+    color: #0fbbff;
+}
+
+.hero-btn:hover {
+    background-color: #006e99;
+    transition-duration: 0.5s;
 }
 
 .nav {
@@ -398,6 +412,11 @@ ul {
     color: white;
 }
 
+.footer-item:hover, .address-text:hover, .contact-text:hover {
+    transition-duration: 0.5s;
+    color: #0fbbff;
+}
+
 .footer-list-logo {
     display: flex;
     gap: 10px;
@@ -458,7 +477,8 @@ ul {
 .dwastula-desktop,
 .divan-raz-desktop,
 .divan-raz-desk,
-.tumba-desk {
+.tumba-desk,
+.podlokotnik-pc {
     display: none;
 }
 
@@ -561,7 +581,8 @@ ul {
         margin-bottom: 30px;
     }
 
-    .divan-img {
+    .divan-img,
+    .podlokotnik-pc {
         display: none;
     }
 
@@ -656,6 +677,7 @@ ul {
         margin-top: 200px;
         display: flex;
         padding: 0px;
+        margin-left: 84px;
     }
 
     .modal-button,
@@ -682,6 +704,14 @@ ul {
         width: 768px;
 
     }
+
+    .newsletter-text-modal {
+        margin-left: 40px;
+    }
+
+    .newsletter-button {
+        margin-left: 40px;
+    }
 }
 
 @media (min-width:1439px) {
@@ -694,7 +724,8 @@ ul {
     .tumba-tablet,
     .podushki,
     .dwastula,
-    .stul-tablet {
+    .stul-tablet,
+    .podlokotnik {
         display: none;
     }
 
@@ -719,7 +750,8 @@ ul {
     .dwastula-desktop,
     .divan-raz-desktop,
     .divan-raz-desk,
-    .tumba-desk {
+    .tumba-desk,
+    .podlokotnik-pc {
         display: block;
     }
 
@@ -810,6 +842,7 @@ ul {
 
     .newsletter-container {
         margin-left: 172px;
+
     }
 
     .stul-desktop {
@@ -860,6 +893,32 @@ ul {
 
     .footer-adres {
         display: flex;
+    }
+
+    .modal1 {
+        height: 552px;
+        width: 960px;
+        padding: 0px;
+        margin-left: 240px;
+    }
+
+    .newsletter-container-modal {
+        display: flex;
+    }
+
+    .modal-button1 {
+        top: 220px;
+        right: 260px;
+    }
+
+    .newsletter-text-modal {
+        margin-top: 84px;
+    }
+
+    .newsletter-button-modal {
+        position: absolute;
+        margin-top: 400px;
+        margin-left: 440px;
     }
 
 }
